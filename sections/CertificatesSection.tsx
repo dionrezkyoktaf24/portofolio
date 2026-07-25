@@ -1,7 +1,6 @@
 'use client';
 
 import Image from 'next/image';
-import { motion } from 'framer-motion';
 import SectionHeading from '@/components/ui/SectionHeading';
 
 const certificates = [
@@ -71,13 +70,7 @@ export default function CertificatesSection() {
   return (
     <section id="certificates" className="pt-24">
       <SectionHeading title="Validations & Awards" subtitle="Recognition" />
-      <motion.div
-        initial={{ opacity: 0, y: 24 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true, amount: 0.3 }}
-        transition={{ duration: 0.55, ease: 'easeOut' }}
-        className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3"
-      >
+      <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
         {certificates.map((certificate) => (
           <article key={certificate.title} className="overflow-hidden rounded-[2rem] border border-border bg-surface/80 shadow-glow">
             <div className="relative h-48 w-full bg-slate-950/70">
@@ -96,7 +89,7 @@ export default function CertificatesSection() {
             </div>
           </article>
         ))}
-      </motion.div>
+      </div>
     </section>
   );
 }
