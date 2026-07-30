@@ -64,7 +64,7 @@ export default function HeroSection() {
               </span>
             </h1>
             <p className="max-w-xl text-base leading-8 text-muted sm:text-lg">
-              A Senior Fullstack Developer crafting high-conversion digital experiences with crystal precision. Specializing in resilient distributed systems and immersive frontend architecture.
+              A Junior Fullstack Developer crafting high-conversion digital experiences with crystal precision. Specializing in resilient distributed systems and immersive frontend architecture.
             </p>
           </div>
           <div className="flex flex-wrap items-center gap-4">
